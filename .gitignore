@@ -1,0 +1,7 @@
+__pycache__/
+*.nbi
+*.nbc
+runs/
+*.npz
+.venv/
+.vscode/
